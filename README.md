@@ -1,5 +1,7 @@
 # 金龙戏珠 · 2027
 
+**[在线演示 ↗](https://www.aipayone.cn/)**
+
 ![透明动效：金龙追逐龙珠，两侧悬挂 2027 宫灯，烟花在落点绽放](assets/preview.png)
 
 一个给网页增添跨年气氛的透明动效。原生 JavaScript，单文件使用，不依赖框架、CDN 或外部图片。
@@ -41,6 +43,10 @@ NewYear2027.destroy();                            // 清除图层与事件监听
 - [金龙头部](assets/dragon-head.webp) 和 [龙爪、尾焰图集](assets/dragon-parts.webp) 是透明 WebP 原素材，由生成式图像工具辅助制作。脚本已内嵌这两张图，运行时不用另外部署。单独替换文件不会改变脚本里的图像。
 - 金鳞、背鳍、须和烟花由 Canvas 绘制；灯笼和龙珠使用内联 SVG。龙身通过 86 个骨骼节点跟随实际路径。
 - [透明预览图](assets/preview.png) 由脚本在空白页面上渲染。
+
+## 友情链接
+
+- [AiPayOne](https://www.aipayone.cn/)
 
 ## 许可
 
